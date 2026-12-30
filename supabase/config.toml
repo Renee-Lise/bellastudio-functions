@@ -1,0 +1,11 @@
+project_id = "wgzsophhtwmmmcynzjdw"
+
+# Le webhook Ko-fi n'envoie pas de JWT : il est protégé par KOFI_VERIFICATION_TOKEN (refus si absent ou faux).
+[functions.verify-subscription]
+verify_jwt = false
+
+[functions.ai-chat]
+verify_jwt = true
+
+[functions.admin-stats]
+verify_jwt = true
